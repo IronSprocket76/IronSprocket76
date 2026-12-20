@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi everyone, I'm IronSprocket76
 
-<!--
-**IronSprocket76/IronSprocket76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie hacker · Prototyping little ideas
 
-Here are some ideas to get you started:
+**Tech I use:** `Scala` · `TypeScript, React & Node.js` · `Kotlin` · `PHP` · `Java` · `Go & Docker`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Who am I
+
+- 📍 Based in New York, USA
+- 💬 Ask me about clean code
+- 🔭 Currently building a Rust rewrite of something
+- 🌱 Learning Spanish and Danish
+
+### On my radar
+
+- type systems
+- developer tooling
+
+### Off-screen
+
+- Loves philosophy and rock climbing
+- Usually outside when the weather cooperates
+
+_Always happy to talk shop._
